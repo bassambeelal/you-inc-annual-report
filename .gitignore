@@ -1,0 +1,8 @@
+node_modules
+dist
+.netlify
+.env
+*.log
+.claude/
+.mcp.json
+.DS_Store
